@@ -1,0 +1,252 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2037915149173182465",
+    "conversation_id": "2117468454374740366",
+    "created_at": "2026-11-03T04:30:19.000Z",
+    "display_text_range": [
+      10,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T05:30:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117474431266382189"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2105444642766651392",
+          "start": 0,
+          "username": "Ellendth"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117474431266382189",
+    "in_reply_to_user_id": "2105444642766651392",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117468454374740366",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Ellendth 卡哇伊捏"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1572,
+        "media_key": "3_2117468099012370432",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWLCBGjaoAAV_3D.jpg",
+        "width": 886
+      },
+      {
+        "height": 1572,
+        "media_key": "3_2117468099087933440",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWLCBG1boAA0YDU.jpg",
+        "width": 886
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2037915149173182465",
+        "conversation_id": "2117468454374740366",
+        "created_at": "2026-11-03T04:30:19.000Z",
+        "display_text_range": [
+          10,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T05:30:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117474431266382189"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2105444642766651392",
+              "start": 0,
+              "username": "Ellendth"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117474431266382189",
+        "in_reply_to_user_id": "2105444642766651392",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117468454374740366",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Ellendth 卡哇伊捏"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117468099012370432",
+            "3_2117468099087933440"
+          ]
+        },
+        "author_id": "2105444642766651392",
+        "conversation_id": "2117468454374740366",
+        "created_at": "2026-11-03T04:06:34.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T05:06:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117468454374740366"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/EfK6Mp9kOS",
+              "end": 26,
+              "expanded_url": "https://x.com/Ellendth/status/2117468454374740366/photo/1",
+              "media_key": "3_2117468099012370432",
+              "start": 3,
+              "url": "https://t.co/EfK6Mp9kOS"
+            },
+            {
+              "display_url": "pic.x.com/EfK6Mp9kOS",
+              "end": 26,
+              "expanded_url": "https://x.com/Ellendth/status/2117468454374740366/photo/1",
+              "media_key": "3_2117468099087933440",
+              "start": 3,
+              "url": "https://t.co/EfK6Mp9kOS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117468454374740366",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2117468099012370432"
+          },
+          {
+            "media_key": "3_2117468099087933440"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 25,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "熊猫 https://t.co/EfK6Mp9kOS"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-28T15:31:11.000Z",
+        "description": "MtF | 07 | 无性恋 | 对所有人都很友好的🥺 | 社交焦虑障碍请见谅 | 不混圈 | 繁/简/ENG | 出生地:HK",
+        "id": "2037915149173182465",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117474431266382189",
+        "name": "Luna (焦虑ing)",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2037915149173182465/1775201245",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2040980903027933184/zF_8vvq7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 752,
+          "following_count": 593,
+          "like_count": 13210,
+          "listed_count": 2,
+          "media_count": 114,
+          "tweet_count": 2061
+        },
+        "url": "",
+        "username": "luna_1111__",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-30T23:48:15.000Z",
+        "description": "Ellen/女/双相/精分/od/自伤/碎碎念/舞萌（？\n熊猫重度依赖/地雷系/\n我的日记 欢迎找我聊天 我很孤独\n会互关同成分",
+        "id": "2105444642766651392",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117468454374740366",
+        "name": "Ellen",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105445001031458816/FJas0ShM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 49,
+          "following_count": 81,
+          "like_count": 236,
+          "listed_count": 0,
+          "media_count": 17,
+          "tweet_count": 180
+        },
+        "url": "",
+        "username": "Ellendth",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

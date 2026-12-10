@@ -1,0 +1,238 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2037915149173182465",
+    "conversation_id": "2112535171392254270",
+    "created_at": "2026-10-20T13:23:28.000Z",
+    "display_text_range": [
+      0,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T14:23:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2112535171392254270"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/k1uchanQ/statu…",
+          "end": 50,
+          "expanded_url": "https://twitter.com/k1uchanQ/status/2112532985396580781",
+          "start": 27,
+          "url": "https://t.co/MabcQPR5kM"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112535171392254270",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112532985396580781",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "一旦被同学知道我推特……..不对其实知道了也没什么事 https://t.co/MabcQPR5kM"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2037915149173182465",
+        "conversation_id": "2112535171392254270",
+        "created_at": "2026-10-20T13:23:28.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T14:23:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112535171392254270"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/k1uchanQ/statu…",
+              "end": 50,
+              "expanded_url": "https://twitter.com/k1uchanQ/status/2112532985396580781",
+              "start": 27,
+              "url": "https://t.co/MabcQPR5kM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112535171392254270",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112532985396580781",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "一旦被同学知道我推特……..不对其实知道了也没什么事 https://t.co/MabcQPR5kM"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1663066129923981312",
+        "conversation_id": "2112532985396580781",
+        "created_at": "2026-10-20T13:14:47.000Z",
+        "display_text_range": [
+          0,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T14:14:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112532985396580781"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 43,
+              "id": "1612848733179510784",
+              "start": 29,
+              "username": "AnnoSoyoTaki_"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/nanami_mua/sta…",
+              "end": 70,
+              "expanded_url": "https://twitter.com/nanami_mua/status/2112516901050175748",
+              "start": 47,
+              "url": "https://t.co/m4nvD35ZSD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112532985396580781",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 60,
+          "like_count": 3,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112516901050175748",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "一旦被同学知道我推特……..不对其实她们知道而且还有互关\n@AnnoSoyoTaki_ 😋👆 https://t.co/m4nvD35ZSD"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-28T15:31:11.000Z",
+        "description": "MtF | 07 | 无性恋 | 欢迎大家跟咱玩🥰 | 不混圈 | 繁/简/ENG | 出生地:HK",
+        "id": "2037915149173182465",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112535171392254270",
+        "name": "Luna (焦虑ing)",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2037915149173182465/1775201245",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2040980903027933184/zF_8vvq7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 709,
+          "following_count": 574,
+          "like_count": 12512,
+          "listed_count": 1,
+          "media_count": 109,
+          "tweet_count": 1933
+        },
+        "url": "",
+        "username": "luna_1111__",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-05-29T06:14:23.000Z",
+        "description": "弃羽Kiu-chan💫/🩵🩷🤍🩷🩵/HRT 261017/生活日常/废话内容/技术分享/原创文案/负面情绪/秋月喵 @qiuylove/请与我互动！",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 68,
+                "start": 59,
+                "username": "qiuylove"
+              }
+            ]
+          }
+        },
+        "id": "1663066129923981312",
+        "is_identity_verified": true,
+        "location": "📍TSN / XMN / Suzhou",
+        "most_recent_tweet_id": "2112532985396580781",
+        "name": "🍥きうちゃん🍰",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1663066129923981312/1791855100",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109793177343610880/5s6kyuE8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8858,
+          "following_count": 1333,
+          "like_count": 232238,
+          "listed_count": 6,
+          "media_count": 1447,
+          "tweet_count": 10444
+        },
+        "url": "",
+        "username": "k1uchanQ",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

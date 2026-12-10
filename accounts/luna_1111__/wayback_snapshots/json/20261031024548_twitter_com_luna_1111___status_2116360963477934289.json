@@ -1,0 +1,203 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2037915149173182465",
+    "conversation_id": "2116360963477934289",
+    "created_at": "2026-10-31T02:45:48.000Z",
+    "display_text_range": [
+      0,
+      2
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T03:45:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2116360963477934289"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/gaochao17lngs/…",
+          "end": 26,
+          "expanded_url": "https://twitter.com/gaochao17lngs/status/2115809814895059420",
+          "start": 3,
+          "url": "https://t.co/mc4xi4pFPT"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116360963477934289",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115809814895059420",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "确实 https://t.co/mc4xi4pFPT"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2037915149173182465",
+        "conversation_id": "2116360963477934289",
+        "created_at": "2026-10-31T02:45:48.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T03:45:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116360963477934289"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/gaochao17lngs/…",
+              "end": 26,
+              "expanded_url": "https://twitter.com/gaochao17lngs/status/2115809814895059420",
+              "start": 3,
+              "url": "https://t.co/mc4xi4pFPT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116360963477934289",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115809814895059420",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "确实 https://t.co/mc4xi4pFPT"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2078779772361232385",
+        "conversation_id": "2115809814895059420",
+        "created_at": "2026-10-29T14:15:44.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T15:15:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115809814895059420"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2115809814895059420",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 17,
+          "impression_count": 19324,
+          "like_count": 1408,
+          "quote_count": 4,
+          "reply_count": 67,
+          "retweet_count": 94
+        },
+        "reply_settings": "everyone",
+        "text": "歧视性少数是低认知行为"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-28T15:31:11.000Z",
+        "description": "MtF | 07 | 无性恋 | 对所有人都很友好的🥺 | 社交焦虑障碍请见谅 | 不混圈 | 繁/简/ENG | 出生地:HK",
+        "id": "2037915149173182465",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116360963477934289",
+        "name": "Luna (焦虑ing)",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2037915149173182465/1775201245",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2040980903027933184/zF_8vvq7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 749,
+          "following_count": 590,
+          "like_count": 13101,
+          "listed_count": 1,
+          "media_count": 113,
+          "tweet_count": 2038
+        },
+        "url": "",
+        "username": "luna_1111__",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-19T09:52:18.000Z",
+        "description": "07年大学生 ai爱好者",
+        "id": "2078779772361232385",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116208837732839882",
+        "name": "okaolu",
+        "pinned_tweet_id": "2108603458182094874",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2078779772361232385/1793167640",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093645726404472832/6-KNDj36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9176,
+          "following_count": 7498,
+          "like_count": 1317,
+          "listed_count": 12,
+          "media_count": 116,
+          "tweet_count": 14850
+        },
+        "url": "",
+        "username": "gaochao17lngs",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

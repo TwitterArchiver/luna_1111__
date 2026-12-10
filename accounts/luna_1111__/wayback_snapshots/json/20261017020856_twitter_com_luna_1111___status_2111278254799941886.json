@@ -1,0 +1,241 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2037915149173182465",
+    "conversation_id": "2111278254799941886",
+    "created_at": "2026-10-17T02:08:56.000Z",
+    "display_text_range": [
+      0,
+      3
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T03:08:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2111278254799941886"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/xiangcai_nya/s…",
+          "end": 27,
+          "expanded_url": "https://twitter.com/xiangcai_nya/status/2111269140388614571",
+          "start": 4,
+          "url": "https://t.co/qvRJh56phg"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111278254799941886",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111269140388614571",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我错了 https://t.co/qvRJh56phg"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2037915149173182465",
+        "conversation_id": "2111278254799941886",
+        "created_at": "2026-10-17T02:08:56.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T03:08:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111278254799941886"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/xiangcai_nya/s…",
+              "end": 27,
+              "expanded_url": "https://twitter.com/xiangcai_nya/status/2111269140388614571",
+              "start": 4,
+              "url": "https://t.co/qvRJh56phg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111278254799941886",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111269140388614571",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我错了 https://t.co/qvRJh56phg"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1153430387504373764",
+        "conversation_id": "2111269140388614571",
+        "created_at": "2026-10-17T01:32:43.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T02:32:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111269140388614571"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Poca2381/statu…",
+              "end": 27,
+              "expanded_url": "https://twitter.com/Poca2381/status/2111124383440031994",
+              "start": 4,
+              "url": "https://t.co/93Koc5UveD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111269140388614571",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 30,
+          "like_count": 2,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111124383440031994",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我错了 https://t.co/93Koc5UveD"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-28T15:31:11.000Z",
+        "description": "MtF | 07 | 无性恋 | 欢迎大家跟咱玩🥰 | 不混圈 | 繁/简/ENG | 出生地:HK",
+        "id": "2037915149173182465",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111278254799941886",
+        "name": "Luna (焦虑ing)",
+        "pinned_tweet_id": "2107479472933114188",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2037915149173182465/1775201245",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2040980903027933184/zF_8vvq7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 709,
+          "following_count": 575,
+          "like_count": 12396,
+          "listed_count": 1,
+          "media_count": 106,
+          "tweet_count": 1905
+        },
+        "url": "",
+        "username": "luna_1111__",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-07-22T22:23:28.000Z",
+        "description": "mtx｜互fo｜纯良xyn｜不混圈\ntg群https://t.co/XZkgF2x3HZ\n第一人格@Wrin520",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 57,
+                "start": 49,
+                "username": "Wrin520"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "t.me/+mn26KZjvhyVlZ…",
+                "end": 44,
+                "expanded_url": "https://t.me/+mn26KZjvhyVlZDEx",
+                "start": 21,
+                "url": "https://t.co/XZkgF2x3HZ"
+              }
+            ]
+          }
+        },
+        "id": "1153430387504373764",
+        "is_identity_verified": false,
+        "location": "Archangel, Russia",
+        "most_recent_tweet_id": "2111269140388614571",
+        "name": "꧁ 葱花香菜重度依赖꧂🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2111223035852406902",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1153430387504373764/1781704040",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109683244488867840/Y3NdMcKq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 876,
+          "following_count": 451,
+          "like_count": 782,
+          "listed_count": 4,
+          "media_count": 57,
+          "tweet_count": 2321
+        },
+        "url": "",
+        "username": "xiangcai_nya",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

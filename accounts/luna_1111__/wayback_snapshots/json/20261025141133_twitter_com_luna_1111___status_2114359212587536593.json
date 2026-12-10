@@ -1,0 +1,214 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2037915149173182465",
+    "conversation_id": "2114355399336038711",
+    "created_at": "2026-10-25T14:11:33.000Z",
+    "display_text_range": [
+      12,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T15:11:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114359212587536593"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1974420946045071360",
+          "start": 0,
+          "username": "sunny98398"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114359212587536593",
+    "in_reply_to_user_id": "1974420946045071360",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114355399336038711",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@sunny98398 加油呀，通常吃一個月後就沒有副作用的了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2037915149173182465",
+        "conversation_id": "2114355399336038711",
+        "created_at": "2026-10-25T14:11:33.000Z",
+        "display_text_range": [
+          12,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T15:11:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114359212587536593"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1974420946045071360",
+              "start": 0,
+              "username": "sunny98398"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114359212587536593",
+        "in_reply_to_user_id": "1974420946045071360",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114355399336038711",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@sunny98398 加油呀，通常吃一個月後就沒有副作用的了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1974420946045071360",
+        "conversation_id": "2114355399336038711",
+        "created_at": "2026-10-25T13:56:24.000Z",
+        "display_text_range": [
+          0,
+          125
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T14:56:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114355399336038711"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2114355399336038711",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 14,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "說說這幾週吃藥的狀況吧(快一個月)\n\n前兩週的藥會讓我嗜睡 喝能量飲都沒法精神的那種 對我的學習影響很大 精神狀態變更差 可能是事情太多了\n\n複診時有跟醫師說明情況 有把一種藥換成別的 換藥後連續一週無嗜睡 但自殺.自傷想法加重 好像是那個藥的副作用"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-28T15:31:11.000Z",
+        "description": "MtF | 07 | 无性恋 | 欢迎大家跟咱玩🥰 | 不混圈 | 繁/简/ENG | 出生地:HK",
+        "id": "2037915149173182465",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114359212587536593",
+        "name": "Luna (焦虑ing)",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2037915149173182465/1775201245",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2040980903027933184/zF_8vvq7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 723,
+          "following_count": 581,
+          "like_count": 12672,
+          "listed_count": 1,
+          "media_count": 112,
+          "tweet_count": 1975
+        },
+        "url": "",
+        "username": "luna_1111__",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-04T10:27:10.000Z",
+        "description": "觀察主頁與推文回fo｜友LGBTQ+｜同類 無發表爭議性話題必回｜正在吃藥治療｜不定時產出較為高深推文｜碎碎念｜主吃泡麵｜無性別｜主研究生物與一點心理學 醫學也有碰過一點｜上學中｜騷擾的一律認定為欠超了｜負面發佈於小號 ｜@cicilngy197653｜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 126,
+                "start": 111,
+                "username": "cicilngy197653"
+              }
+            ]
+          }
+        },
+        "id": "1974420946045071360",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114356327707537753",
+        "name": "濪",
+        "pinned_tweet_id": "2081484508357070991",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1974420946045071360/1790426285",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103825378959904768/ov_01XOC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 142,
+          "following_count": 147,
+          "like_count": 4744,
+          "listed_count": 0,
+          "media_count": 174,
+          "tweet_count": 2051
+        },
+        "url": "",
+        "username": "sunny98398",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

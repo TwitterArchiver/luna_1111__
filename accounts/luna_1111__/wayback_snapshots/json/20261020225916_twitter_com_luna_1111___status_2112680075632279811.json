@@ -1,0 +1,218 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2037915149173182465",
+    "conversation_id": "2112535171392254270",
+    "created_at": "2026-10-20T22:59:16.000Z",
+    "display_text_range": [
+      11,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T23:59:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112680075632279811"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2077882180357808128",
+          "start": 0,
+          "username": "Ennis3uwx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112680075632279811",
+    "in_reply_to_user_id": "2077882180357808128",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112658921269936504",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Ennis3uwx 🫂"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2037915149173182465",
+        "conversation_id": "2112535171392254270",
+        "created_at": "2026-10-20T22:59:16.000Z",
+        "display_text_range": [
+          11,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T23:59:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112680075632279811"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2077882180357808128",
+              "start": 0,
+              "username": "Ennis3uwx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112680075632279811",
+        "in_reply_to_user_id": "2077882180357808128",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112658921269936504",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Ennis3uwx 🫂"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077882180357808128",
+        "conversation_id": "2112535171392254270",
+        "created_at": "2026-10-20T21:35:12.000Z",
+        "display_text_range": [
+          13,
+          128
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T22:35:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112658921269936504"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2037915149173182465",
+              "start": 0,
+              "username": "luna_1111__"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112658921269936504",
+        "in_reply_to_user_id": "2037915149173182465",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 16,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112535171392254270",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@luna_1111__ 我會死得，我Snap的頭像事件，已經引起全年級的關注，事緣是我的Snap頭像就是我X這個，但是他們全部問我是不是跨，然後幫我改名字 Ennis改Enita，我真的10分討厭他們，全部都是歧視，如果再被發現推特，我就真的會社會性死亡"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-28T15:31:11.000Z",
+        "description": "MtF | 07 | 无性恋 | 欢迎大家跟咱玩🥰 | 不混圈 | 繁/简/ENG | 出生地:HK",
+        "id": "2037915149173182465",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112680075632279811",
+        "name": "Luna (焦虑ing)",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2037915149173182465/1775201245",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2040980903027933184/zF_8vvq7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 710,
+          "following_count": 574,
+          "like_count": 12520,
+          "listed_count": 1,
+          "media_count": 109,
+          "tweet_count": 1934
+        },
+        "url": "",
+        "username": "luna_1111__",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-16T22:25:46.000Z",
+        "description": "拉拉，跨畜，被家人無視出櫃，enfp/infp? GD ing，恩恩",
+        "id": "2077882180357808128",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112679600744460780",
+        "name": "Ennis恩恩🏳️‍⚧️🏳️‍🌈🇭🇰to🇬🇧❤️🇹🇼跨女les💗",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2079727153118105600/dCuBa-tY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 302,
+          "following_count": 914,
+          "like_count": 6653,
+          "listed_count": 0,
+          "media_count": 14,
+          "tweet_count": 1295
+        },
+        "url": "",
+        "username": "Ennis3uwx",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

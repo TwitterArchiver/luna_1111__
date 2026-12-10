@@ -1,0 +1,261 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2037915149173182465",
+    "conversation_id": "2129841302464593924",
+    "created_at": "2026-12-07T08:06:19.000Z",
+    "display_text_range": [
+      15,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T09:06:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129849975416975416"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1440983154131488774",
+          "start": 0,
+          "username": "daisy38193824"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129849975416975416",
+    "in_reply_to_user_id": "1440983154131488774",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129841302464593924",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@daisy38193824 好听！"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2129841281853706240",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY63XIjaUAAcr6G.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2037915149173182465",
+        "conversation_id": "2129841302464593924",
+        "created_at": "2026-12-07T08:06:19.000Z",
+        "display_text_range": [
+          15,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T09:06:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129849975416975416"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1440983154131488774",
+              "start": 0,
+              "username": "daisy38193824"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129849975416975416",
+        "in_reply_to_user_id": "1440983154131488774",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129841302464593924",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@daisy38193824 好听！"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129841281853706240"
+          ]
+        },
+        "author_id": "1440983154131488774",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2129841302464593924",
+        "created_at": "2026-12-07T07:31:51.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T08:31:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129841302464593924"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/VgM6SEsziD",
+              "end": 30,
+              "expanded_url": "https://x.com/daisy38193824/status/2129841302464593924/photo/1",
+              "media_key": "3_2129841281853706240",
+              "start": 7,
+              "url": "https://t.co/VgM6SEsziD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129841302464593924",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2129841281853706240"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 18,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "系ぎて好听！ https://t.co/VgM6SEsziD"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-28T15:31:11.000Z",
+        "description": "MtF | 07 | 无性恋 | 对所有人都很友好的🥺 | 社交焦虑障碍请见谅 | 不混圈 | 繁/简/ENG | 出生地:HK",
+        "id": "2037915149173182465",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129849975416975416",
+        "name": "Luna (焦虑ing)",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2037915149173182465/1775201245",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2040980903027933184/zF_8vvq7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 773,
+          "following_count": 607,
+          "like_count": 14094,
+          "listed_count": 2,
+          "media_count": 123,
+          "tweet_count": 2292
+        },
+        "url": "",
+        "username": "luna_1111__",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-09-23T10:15:39.000Z",
+        "description": "你好，这里是Fallin，也可以叫我可可/琴美/Kotomi ♡\n无证HRT中｜19.03.2026｜INFP｜04.03.2001\n重度社恐/慢热/游戏控/浪漫主义/理想主义/念旧/敏感/抑郁｜有过自伤与OD经历\nmaimai/音乐/动漫/文学/摄影/电影/戏剧/艺术/小动物/花/星空/沿途风景\n欢迎同类互fo！",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/fallin22938",
+                "end": 23,
+                "expanded_url": "https://ngl.link/fallin22938",
+                "start": 0,
+                "url": "https://t.co/wx8CXSoWbA"
+              }
+            ]
+          }
+        },
+        "id": "1440983154131488774",
+        "is_identity_verified": false,
+        "location": "   The Absolute          NGL👉",
+        "most_recent_tweet_id": "2129841405963166166",
+        "name": "𝓕𝓪𝓵𝓵𝓲𝓷'🍥",
+        "pinned_tweet_id": "2119665824025952430",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1440983154131488774/1783133699",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123659053968838656/_vOxGZuP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1102,
+          "following_count": 1036,
+          "like_count": 4077,
+          "listed_count": 2,
+          "media_count": 93,
+          "tweet_count": 131
+        },
+        "url": "https://t.co/wx8CXSoWbA",
+        "username": "daisy38193824",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

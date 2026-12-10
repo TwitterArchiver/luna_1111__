@@ -1,0 +1,203 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2037915149173182465",
+    "conversation_id": "2129468139184521283",
+    "created_at": "2026-12-06T06:49:02.000Z",
+    "display_text_range": [
+      0,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T07:49:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2129468139184521283"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/cyeezzzhfx/sta…",
+          "end": 38,
+          "expanded_url": "https://twitter.com/cyeezzzhfx/status/2129456180867248425",
+          "start": 15,
+          "url": "https://t.co/1CPmKfndu3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129468139184521283",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129456180867248425",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "但是我很享受那种悲伤的感觉🥺 https://t.co/1CPmKfndu3"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2037915149173182465",
+        "conversation_id": "2129468139184521283",
+        "created_at": "2026-12-06T06:49:02.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T07:49:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129468139184521283"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/cyeezzzhfx/sta…",
+              "end": 38,
+              "expanded_url": "https://twitter.com/cyeezzzhfx/status/2129456180867248425",
+              "start": 15,
+              "url": "https://t.co/1CPmKfndu3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129468139184521283",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129456180867248425",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "但是我很享受那种悲伤的感觉🥺 https://t.co/1CPmKfndu3"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2055478292732694528",
+        "conversation_id": "2129456180867248425",
+        "created_at": "2026-12-06T06:01:31.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T07:01:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129456180867248425"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2129456180867248425",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 401,
+          "like_count": 15,
+          "quote_count": 1,
+          "reply_count": 9,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "抑郁症患者听悲伤音乐，可能更容易陷入情绪共鸣。一段旋律就能勾起回忆，突然低落、鼻酸，甚至止不住地想哭。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-28T15:31:11.000Z",
+        "description": "MtF | 07 | 无性恋 | 对所有人都很友好的🥺 | 社交焦虑障碍请见谅 | 不混圈 | 繁/简/ENG | 出生地:HK",
+        "id": "2037915149173182465",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129468139184521283",
+        "name": "Luna (焦虑ing)",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2037915149173182465/1775201245",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2040980903027933184/zF_8vvq7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 773,
+          "following_count": 606,
+          "like_count": 14061,
+          "listed_count": 2,
+          "media_count": 123,
+          "tweet_count": 2281
+        },
+        "url": "",
+        "username": "luna_1111__",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-16T02:40:31.000Z",
+        "description": "INTJ猫娘🐈｜心理与认知探索/亚文化\n男娘保养 & 营养实践\nAI / 金融新手村    糖商",
+        "id": "2055478292732694528",
+        "is_identity_verified": false,
+        "location": "喵星（全是猫娘）",
+        "most_recent_tweet_id": "2129468124714188854",
+        "name": "Silas Ye🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2055478292732694528/1785222360",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107084608022171648/qzM7R3wk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10038,
+          "following_count": 8879,
+          "like_count": 49574,
+          "listed_count": 6,
+          "media_count": 171,
+          "tweet_count": 40421
+        },
+        "url": "",
+        "username": "cyeezzzhfx",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

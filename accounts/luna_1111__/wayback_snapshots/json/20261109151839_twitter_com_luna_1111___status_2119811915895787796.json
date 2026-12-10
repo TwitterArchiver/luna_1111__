@@ -1,0 +1,203 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2037915149173182465",
+    "conversation_id": "2119780234547560493",
+    "created_at": "2026-11-09T15:18:39.000Z",
+    "display_text_range": [
+      12,
+      36
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T16:18:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119811915895787796"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2067405822498586624",
+          "start": 0,
+          "username": "likliuying"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119811915895787796",
+    "in_reply_to_user_id": "2067405822498586624",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119780234547560493",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@likliuying 那就涂薄一些喵 基本上15分钟内干就是没问题的了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2037915149173182465",
+        "conversation_id": "2119780234547560493",
+        "created_at": "2026-11-09T15:18:39.000Z",
+        "display_text_range": [
+          12,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T16:18:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119811915895787796"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2067405822498586624",
+              "start": 0,
+              "username": "likliuying"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119811915895787796",
+        "in_reply_to_user_id": "2067405822498586624",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119780234547560493",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@likliuying 那就涂薄一些喵 基本上15分钟内干就是没问题的了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2067405822498586624",
+        "conversation_id": "2119780234547560493",
+        "created_at": "2026-11-09T13:12:46.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T14:12:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119780234547560493"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119780234547560493",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 28,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "有谁知道凝胶涂多了皮肤像是胶水风干后的样子怎么办，涂的方式有什么要改进的"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-28T15:31:11.000Z",
+        "description": "MtF | 07 | 无性恋 | 对所有人都很友好的🥺 | 社交焦虑障碍请见谅 | 不混圈 | 繁/简/ENG | 出生地:HK",
+        "id": "2037915149173182465",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119811915895787796",
+        "name": "Luna (焦虑ing)",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2037915149173182465/1775201245",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2040980903027933184/zF_8vvq7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 754,
+          "following_count": 594,
+          "like_count": 13388,
+          "listed_count": 2,
+          "media_count": 115,
+          "tweet_count": 2112
+        },
+        "url": "",
+        "username": "luna_1111__",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-18T00:36:19.000Z",
+        "description": "不会社交，只会一个人缩在角落当个透明人看世界",
+        "id": "2067405822498586624",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119799060827943195",
+        "name": "星曦月",
+        "pinned_tweet_id": "2115040812606304680",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2067405822498586624/1783527015",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2067406250070224896/xQ1GKOFi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 29,
+          "following_count": 50,
+          "like_count": 170,
+          "listed_count": 0,
+          "media_count": 6,
+          "tweet_count": 224
+        },
+        "url": "",
+        "username": "likliuying",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

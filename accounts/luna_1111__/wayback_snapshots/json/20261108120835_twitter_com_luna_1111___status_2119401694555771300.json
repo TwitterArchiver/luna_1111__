@@ -1,0 +1,202 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2037915149173182465",
+    "conversation_id": "2119401694555771300",
+    "created_at": "2026-11-08T12:08:35.000Z",
+    "display_text_range": [
+      0,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T13:08:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2119401694555771300"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Ellendth/statu…",
+          "end": 36,
+          "expanded_url": "https://twitter.com/Ellendth/status/2119399242301337944",
+          "start": 13,
+          "url": "https://t.co/y2NMJUrNqD"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119401694555771300",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119399242301337944",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "都是神颜 就我一个丑逼… https://t.co/y2NMJUrNqD"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2037915149173182465",
+        "conversation_id": "2119401694555771300",
+        "created_at": "2026-11-08T12:08:35.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T13:08:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119401694555771300"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Ellendth/statu…",
+              "end": 36,
+              "expanded_url": "https://twitter.com/Ellendth/status/2119399242301337944",
+              "start": 13,
+              "url": "https://t.co/y2NMJUrNqD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119401694555771300",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119399242301337944",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "都是神颜 就我一个丑逼… https://t.co/y2NMJUrNqD"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2105444642766651392",
+        "conversation_id": "2119399242301337944",
+        "created_at": "2026-11-08T11:58:50.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T12:58:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119399242301337944"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119399242301337944",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 1,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "都是神颜 就我一个丑逼…"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-28T15:31:11.000Z",
+        "description": "MtF | 07 | 无性恋 | 对所有人都很友好的🥺 | 社交焦虑障碍请见谅 | 不混圈 | 繁/简/ENG | 出生地:HK",
+        "id": "2037915149173182465",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119401694555771300",
+        "name": "Luna (焦虑ing)",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2037915149173182465/1775201245",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2040980903027933184/zF_8vvq7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 752,
+          "following_count": 590,
+          "like_count": 13322,
+          "listed_count": 2,
+          "media_count": 115,
+          "tweet_count": 2084
+        },
+        "url": "",
+        "username": "luna_1111__",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-30T23:48:15.000Z",
+        "description": "Ellen/女/双相/精分/od/自伤/碎碎念/舞萌（？\n熊猫重度依赖/地雷系/病娇控\n我的日记 欢迎找我聊天 我很孤独\n会互关同成分",
+        "id": "2105444642766651392",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119399242301337944",
+        "name": "Ellen",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105445001031458816/FJas0ShM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 63,
+          "following_count": 93,
+          "like_count": 249,
+          "listed_count": 0,
+          "media_count": 20,
+          "tweet_count": 196
+        },
+        "url": "",
+        "username": "Ellendth",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

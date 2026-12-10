@@ -1,0 +1,204 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2037915149173182465",
+    "conversation_id": "2126931221968269662",
+    "created_at": "2026-11-29T06:49:13.000Z",
+    "display_text_range": [
+      14,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T07:49:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126931467997762019"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2002635057371230209",
+          "start": 0,
+          "username": "LeLobai24933"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126931467997762019",
+    "in_reply_to_user_id": "2002635057371230209",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126931221968269662",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@LeLobai24933 翻回去😤"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2037915149173182465",
+        "conversation_id": "2126931221968269662",
+        "created_at": "2026-11-29T06:49:13.000Z",
+        "display_text_range": [
+          14,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T07:49:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126931467997762019"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2002635057371230209",
+              "start": 0,
+              "username": "LeLobai24933"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126931467997762019",
+        "in_reply_to_user_id": "2002635057371230209",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126931221968269662",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LeLobai24933 翻回去😤"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2002635057371230209",
+        "conversation_id": "2126931221968269662",
+        "created_at": "2026-11-29T06:48:14.000Z",
+        "display_text_range": [
+          0,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T07:48:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126931221968269662"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126931221968269662",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "有病吧没事朝我翻白眼干什么\n我和你一点关系没有，抬头看了我一眼就一个大白眼甩我脸上，一股厌烦的表情\n我靠你妈死了是吧\n。🙄"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-28T15:31:11.000Z",
+        "description": "MtF | 07 | 无性恋 | 对所有人都很友好的🥺 | 社交焦虑障碍请见谅 | 不混圈 | 繁/简/ENG | 出生地:HK",
+        "id": "2037915149173182465",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126931467997762019",
+        "name": "Luna (焦虑ing)",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2037915149173182465/1775201245",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2040980903027933184/zF_8vvq7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 768,
+          "following_count": 605,
+          "like_count": 13938,
+          "listed_count": 2,
+          "media_count": 123,
+          "tweet_count": 2254
+        },
+        "url": "",
+        "username": "luna_1111__",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-21T07:00:06.000Z",
+        "description": "INFP-T(♂)\n一个喜欢库洛米的高二生💜\n（weekends＆holidays may online）\n努力对所有人保持友好💖\n当然你首先得至少是个活人。。\n(I block AI account🚫)\n不想涉及任何政治话题❌",
+        "id": "2002635057371230209",
+        "is_identity_verified": false,
+        "location": "🇨🇳",
+        "most_recent_tweet_id": "2126931409126514986",
+        "name": "白ちゃん",
+        "pinned_tweet_id": "2121925387399664007",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2002635057371230209/1793424014",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113994529837572097/YWm3w0qw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 127,
+          "following_count": 168,
+          "like_count": 7106,
+          "listed_count": 1,
+          "media_count": 732,
+          "tweet_count": 3078
+        },
+        "url": "",
+        "username": "LeLobai24933",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

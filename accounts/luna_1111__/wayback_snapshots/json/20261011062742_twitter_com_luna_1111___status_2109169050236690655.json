@@ -1,0 +1,231 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2037915149173182465",
+    "conversation_id": "2108538406569742499",
+    "created_at": "2026-10-11T06:27:42.000Z",
+    "display_text_range": [
+      17,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T07:27:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109169050236690655"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1574720577969197056",
+          "start": 0,
+          "username": "rafaeru54035903"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109169050236690655",
+    "in_reply_to_user_id": "1574720577969197056",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109166259644313860",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@rafaeru54035903 🥺🫂"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2037915149173182465",
+        "conversation_id": "2108538406569742499",
+        "created_at": "2026-10-11T06:27:42.000Z",
+        "display_text_range": [
+          17,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T07:27:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109169050236690655"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1574720577969197056",
+              "start": 0,
+              "username": "rafaeru54035903"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109169050236690655",
+        "in_reply_to_user_id": "1574720577969197056",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109166259644313860",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@rafaeru54035903 🥺🫂"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1574720577969197056",
+        "conversation_id": "2108538406569742499",
+        "created_at": "2026-10-11T06:16:37.000Z",
+        "display_text_range": [
+          13,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T07:16:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109166259644313860"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2037915149173182465",
+              "start": 0,
+              "username": "luna_1111__"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109166259644313860",
+        "in_reply_to_user_id": "2037915149173182465",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108538406569742499",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@luna_1111__ 为什么我看到这句话的时候直接哭出来了？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-28T15:31:11.000Z",
+        "description": "MtF | 07 | 无性恋 | 欢迎大家跟咱玩🥰 | 不混圈 | 繁/简/ENG | 出生地:HK",
+        "id": "2037915149173182465",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109169050236690655",
+        "name": "Luna (焦虑ing)",
+        "pinned_tweet_id": "2107479472933114188",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2037915149173182465/1775201245",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2040980903027933184/zF_8vvq7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 706,
+          "following_count": 574,
+          "like_count": 12130,
+          "listed_count": 1,
+          "media_count": 104,
+          "tweet_count": 1844
+        },
+        "url": "",
+        "username": "luna_1111__",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-09-27T11:20:35.000Z",
+        "description": "🏳️‍⚧️大好きな妹@umehara02A01，想要🍥可以找咱买",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 10,
+                "username": "umehara02A01"
+              }
+            ]
+          }
+        },
+        "id": "1574720577969197056",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109168792546996283",
+        "name": "汐海芯🏳️‍⚧️",
+        "pinned_tweet_id": "2084241225478201744",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1574720577969197056/1786328888",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2084170323860353024/Ai6Y1TUu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 80,
+          "following_count": 109,
+          "like_count": 389,
+          "listed_count": 2,
+          "media_count": 4,
+          "tweet_count": 397
+        },
+        "url": "",
+        "username": "rafaeru54035903",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
