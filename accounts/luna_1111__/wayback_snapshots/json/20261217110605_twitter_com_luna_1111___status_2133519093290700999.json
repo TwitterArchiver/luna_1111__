@@ -1,0 +1,303 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2037915149173182465",
+    "conversation_id": "2133221660065251415",
+    "created_at": "2026-12-17T11:06:05.000Z",
+    "display_text_range": [
+      29,
+      36
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-17T12:06:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133519093290700999"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2023432790319177729",
+          "start": 0,
+          "username": "Sleeping_qwq"
+        },
+        {
+          "end": 28,
+          "id": "2024129874894745600",
+          "start": 14,
+          "username": "Estradiol_mtf"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133519093290700999",
+    "in_reply_to_user_id": "2023432790319177729",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133514304964165930",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Sleeping_qwq @Estradiol_mtf 大部分都可以的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2037915149173182465",
+        "conversation_id": "2133221660065251415",
+        "created_at": "2026-12-17T11:06:05.000Z",
+        "display_text_range": [
+          29,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T12:06:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133519093290700999"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2023432790319177729",
+              "start": 0,
+              "username": "Sleeping_qwq"
+            },
+            {
+              "end": 28,
+              "id": "2024129874894745600",
+              "start": 14,
+              "username": "Estradiol_mtf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133519093290700999",
+        "in_reply_to_user_id": "2023432790319177729",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133514304964165930",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Sleeping_qwq @Estradiol_mtf 大部分都可以的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023432790319177729",
+        "conversation_id": "2133221660065251415",
+        "created_at": "2026-12-17T10:47:03.000Z",
+        "display_text_range": [
+          28,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T11:47:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133514304964165930"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2037915149173182465",
+              "start": 0,
+              "username": "luna_1111__"
+            },
+            {
+              "end": 27,
+              "id": "2024129874894745600",
+              "start": 13,
+              "username": "Estradiol_mtf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133514304964165930",
+        "in_reply_to_user_id": "2037915149173182465",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 9,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133223990072365143",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@luna_1111__ @Estradiol_mtf 大陆的软件在上面还可用吗"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-28T15:31:11.000Z",
+        "description": "MtF | 07 | 无性恋 | 对所有人都很友好的🥺 | 社交焦虑障碍请见谅 | 不混圈 | 繁/简/ENG | 出生地:HK",
+        "id": "2037915149173182465",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2133519093290700999",
+        "name": "Luna (焦虑ing)",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2037915149173182465/1775201245",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2040980903027933184/zF_8vvq7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 806,
+          "following_count": 621,
+          "like_count": 14544,
+          "listed_count": 3,
+          "media_count": 125,
+          "tweet_count": 2430
+        },
+        "url": "",
+        "username": "luna_1111__",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T16:22:35.000Z",
+        "description": "平平无奇在读高中牲 | 立志刷新在每一个奇怪的角落（bushi | Arcaea 和 舞萌 DX 萌新 | 求互 fo 二号机 @sleeping_qwq233",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 80,
+                "start": 64,
+                "username": "sleeping_qwq233"
+              }
+            ]
+          }
+        },
+        "id": "2023432790319177729",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2133515053320241194",
+        "name": "qwq 互fo大欢迎喵",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2023436484406337536/Jw3l8ikX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 210,
+          "following_count": 279,
+          "like_count": 6982,
+          "listed_count": 0,
+          "media_count": 53,
+          "tweet_count": 2348
+        },
+        "url": "",
+        "username": "Sleeping_qwq",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-18T14:32:34.000Z",
+        "description": "github: https://t.co/bNW7dMnpRv\n\nOyama-s-HRT-Tracker Developer\n\nMy blog:https://t.co/csCuxbX5Bh\n\nTrans Girl 🏳️‍⚧️",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "github.com/fantuanmtf",
+                "end": 31,
+                "expanded_url": "https://github.com/fantuanmtf",
+                "start": 8,
+                "url": "https://t.co/bNW7dMnpRv"
+              },
+              {
+                "display_url": "…7srrg4ud3b3fm6wtigono5ii3ldw3qd.onion",
+                "end": 95,
+                "expanded_url": "http://lgbtqiadfu5epuzzc52vsmw657srrg4ud3b3fm6wtigono5ii3ldw3qd.onion",
+                "start": 72,
+                "url": "https://t.co/csCuxbX5Bh"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "…7srrg4ud3b3fm6wtigono5ii3ldw3qd.onion",
+                "end": 23,
+                "expanded_url": "http://lgbtqiadfu5epuzzc52vsmw657srrg4ud3b3fm6wtigono5ii3ldw3qd.onion/",
+                "start": 0,
+                "url": "https://t.co/wjsG7APgzZ"
+              }
+            ]
+          }
+        },
+        "id": "2024129874894745600",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2133518235563946170",
+        "name": "シュガーオレンジ",
+        "pinned_tweet_id": "2132366183764553731",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2024129874894745600/1789250214",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105176291893026816/4bl66eg6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 618,
+          "following_count": 58,
+          "like_count": 9,
+          "listed_count": 3,
+          "media_count": 372,
+          "tweet_count": 2475
+        },
+        "url": "https://t.co/wjsG7APgzZ",
+        "username": "Estradiol_mtf",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,338 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2037915149173182465",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "id": "2128020396809084928",
+          "name": "テスト12月"
+        }
+      }
+    ],
+    "conversation_id": "2132447899057553796",
+    "created_at": "2026-12-14T12:09:32.000Z",
+    "display_text_range": [
+      0,
+      77
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-14T13:09:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2132447899057553796"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/ttttk567/statu…",
+          "end": 101,
+          "expanded_url": "https://twitter.com/ttttk567/status/2132415259613044777",
+          "start": 78,
+          "url": "https://t.co/gcvBh7CuWM"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132447899057553796",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132415259613044777",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "Debian, Ubuntu, QubesOS, Tails, Whonix, Fedora, Void, Arch 都会装喵🥺 这样的猫猫可以带回家嘛? https://t.co/gcvBh7CuWM"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2037915149173182465",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "2128020396809084928",
+              "name": "テスト12月"
+            }
+          }
+        ],
+        "conversation_id": "2132447899057553796",
+        "created_at": "2026-12-14T12:09:32.000Z",
+        "display_text_range": [
+          0,
+          77
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T13:09:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132447899057553796"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/ttttk567/statu…",
+              "end": 101,
+              "expanded_url": "https://twitter.com/ttttk567/status/2132415259613044777",
+              "start": 78,
+              "url": "https://t.co/gcvBh7CuWM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132447899057553796",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132415259613044777",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Debian, Ubuntu, QubesOS, Tails, Whonix, Fedora, Void, Arch 都会装喵🥺 这样的猫猫可以带回家嘛? https://t.co/gcvBh7CuWM"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1660586167807664129",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Linux",
+              "id": "848959431836487680",
+              "name": "Linux"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Linux",
+              "id": "848959431836487680",
+              "name": "Linux"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "2128020396809084928",
+              "name": "テスト12月"
+            }
+          }
+        ],
+        "conversation_id": "2132415259613044777",
+        "created_at": "2026-12-14T09:59:50.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T10:59:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132415259613044777"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/f4ll3n_cr34tur…",
+              "end": 68,
+              "expanded_url": "https://twitter.com/f4ll3n_cr34tur3/status/2132114376278593692",
+              "start": 45,
+              "url": "https://t.co/nk3ocoWe9J"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132415259613044777",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 363,
+          "like_count": 13,
+          "quote_count": 1,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132114376278593692",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Ubuntu、Arch、Debian、CentOS 都会装喵🥺 这样的猫猫可以带回家嘛？ https://t.co/nk3ocoWe9J"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-28T15:31:11.000Z",
+        "description": "MtF | 07 | 无性恋 | 对所有人都很友好的🥺 | 社交焦虑障碍请见谅 | 不混圈 | 繁/简/ENG | 出生地:HK",
+        "id": "2037915149173182465",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132447899057553796",
+        "name": "Luna (焦虑ing)",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2037915149173182465/1775201245",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2040980903027933184/zF_8vvq7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 791,
+          "following_count": 620,
+          "like_count": 14331,
+          "listed_count": 2,
+          "media_count": 125,
+          "tweet_count": 2373
+        },
+        "url": "",
+        "username": "luna_1111__",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-05-22T09:59:37.000Z",
+        "description": "INTP / AuDHD （已确诊）经常刷新在作死的边缘 🥕\nLife is a creation, not a discovery.\n最可爱的宝宝@Merak_Rinchi\n博客https://t.co/loGk7ipBaR",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 87,
+                "start": 74,
+                "username": "Merak_Rinchi"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "newmoon.space",
+                "end": 113,
+                "expanded_url": "http://www.newmoon.space",
+                "start": 90,
+                "url": "https://t.co/loGk7ipBaR"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "newmoon.space",
+                "end": 23,
+                "expanded_url": "http://www.newmoon.space",
+                "start": 0,
+                "url": "https://t.co/loGk7ipBaR"
+              }
+            ]
+          }
+        },
+        "id": "1660586167807664129",
+        "is_identity_verified": false,
+        "location": "Beijing",
+        "most_recent_tweet_id": "2132430931411841318",
+        "name": "上弦月",
+        "pinned_tweet_id": "2039014252552523879",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1660586167807664129/1760441422",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2066369584224198656/N9WKr45P_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1185,
+          "following_count": 2093,
+          "like_count": 7403,
+          "listed_count": 1,
+          "media_count": 373,
+          "tweet_count": 1825
+        },
+        "url": "https://t.co/loGk7ipBaR",
+        "username": "ttttk567",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

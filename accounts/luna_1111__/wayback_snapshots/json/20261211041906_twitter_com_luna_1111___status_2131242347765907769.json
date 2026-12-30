@@ -1,0 +1,138 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "poll_ids": [
+        "2131242346511753217"
+      ]
+    },
+    "author_id": "2037915149173182465",
+    "card_uri": "card://2131242346511753217",
+    "conversation_id": "2131242347765907769",
+    "created_at": "2026-12-11T04:19:06.000Z",
+    "display_text_range": [
+      0,
+      7
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T05:19:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131242347765907769"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2131242347765907769",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "今天要不要zw"
+  },
+  "includes": {
+    "polls": [
+      {
+        "duration_minutes": 720,
+        "end_datetime": "2026-12-11T16:19:06.000Z",
+        "id": "2131242346511753217",
+        "options": [
+          {
+            "label": "要",
+            "position": 1,
+            "votes": 0
+          },
+          {
+            "label": "不要",
+            "position": 2,
+            "votes": 0
+          }
+        ],
+        "voting_status": "open"
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "poll_ids": [
+            "2131242346511753217"
+          ]
+        },
+        "author_id": "2037915149173182465",
+        "card_uri": "card://2131242346511753217",
+        "conversation_id": "2131242347765907769",
+        "created_at": "2026-12-11T04:19:06.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T05:19:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131242347765907769"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2131242347765907769",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "今天要不要zw"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-28T15:31:11.000Z",
+        "description": "MtF | 07 | 无性恋 | 对所有人都很友好的🥺 | 社交焦虑障碍请见谅 | 不混圈 | 繁/简/ENG | 出生地:HK",
+        "id": "2037915149173182465",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131242347765907769",
+        "name": "Luna (焦虑ing)",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2037915149173182465/1775201245",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2040980903027933184/zF_8vvq7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 787,
+          "following_count": 622,
+          "like_count": 14153,
+          "listed_count": 2,
+          "media_count": 123,
+          "tweet_count": 2322
+        },
+        "url": "",
+        "username": "luna_1111__",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

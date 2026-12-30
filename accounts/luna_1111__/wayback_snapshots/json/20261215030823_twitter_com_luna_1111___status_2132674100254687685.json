@@ -1,0 +1,220 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2037915149173182465",
+    "conversation_id": "2132674100254687685",
+    "created_at": "2026-12-15T03:08:23.000Z",
+    "display_text_range": [
+      0,
+      45
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-15T04:08:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2132674100254687685"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/ccnanoQAQ/stat…",
+          "end": 69,
+          "expanded_url": "https://twitter.com/ccnanoQAQ/status/2132645135817334882",
+          "start": 46,
+          "url": "https://t.co/8Z9Hc71Vsz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132674100254687685",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132645135817334882",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "其实我线下不怎么好看，所以一直很感谢包容我的朋友们，谢谢她们没有嫌弃我愿意跟我玩..... https://t.co/8Z9Hc71Vsz"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2037915149173182465",
+        "conversation_id": "2132674100254687685",
+        "created_at": "2026-12-15T03:08:23.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T04:08:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132674100254687685"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/ccnanoQAQ/stat…",
+              "end": 69,
+              "expanded_url": "https://twitter.com/ccnanoQAQ/status/2132645135817334882",
+              "start": 46,
+              "url": "https://t.co/8Z9Hc71Vsz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132674100254687685",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132645135817334882",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "其实我线下不怎么好看，所以一直很感谢包容我的朋友们，谢谢她们没有嫌弃我愿意跟我玩..... https://t.co/8Z9Hc71Vsz"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1695108682605080576",
+        "conversation_id": "2132645135817334882",
+        "created_at": "2026-12-15T01:13:17.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T02:13:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132645135817334882"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Nyacocoaw/stat…",
+              "end": 69,
+              "expanded_url": "https://twitter.com/Nyacocoaw/status/2132642947166589299",
+              "start": 46,
+              "url": "https://t.co/i9sw5kI9aX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132645135817334882",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 328,
+          "like_count": 11,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132642947166589299",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "其实我线下不怎么好看，所以一直很感谢包容我的朋友们，谢谢她们没有嫌弃我愿意跟我玩..... https://t.co/i9sw5kI9aX"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-28T15:31:11.000Z",
+        "description": "MtF | 07 | 无性恋 | 对所有人都很友好的🥺 | 社交焦虑障碍请见谅 | 不混圈 | 繁/简/ENG | 出生地:HK",
+        "id": "2037915149173182465",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132674100254687685",
+        "name": "Luna (焦虑ing)",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2037915149173182465/1775201245",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2040980903027933184/zF_8vvq7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 798,
+          "following_count": 625,
+          "like_count": 14400,
+          "listed_count": 3,
+          "media_count": 126,
+          "tweet_count": 2398
+        },
+        "url": "",
+        "username": "luna_1111__",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-25T16:20:04.000Z",
+        "description": "22岁，栖息于日本某处。仿佛无处不在，却又无影无踪。",
+        "id": "1695108682605080576",
+        "is_identity_verified": false,
+        "location": "浙江。",
+        "most_recent_tweet_id": "2132673499236045087",
+        "name": "ccnano （废萌版）",
+        "pinned_tweet_id": "1779609957475680724",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1695108682605080576/1793369949",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1759962566225481728/ktAnhzqh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3430,
+          "following_count": 1213,
+          "like_count": 75614,
+          "listed_count": 2,
+          "media_count": 2058,
+          "tweet_count": 17143
+        },
+        "url": "",
+        "username": "ccnanoQAQ",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

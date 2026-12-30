@@ -1,0 +1,203 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2037915149173182465",
+    "conversation_id": "2134289282944954500",
+    "created_at": "2026-12-19T14:06:32.000Z",
+    "display_text_range": [
+      0,
+      138
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-19T15:06:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2134289282944954500"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1836765350291222528",
+          "start": 3,
+          "username": "Jack1114503"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2134289282944954500",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 8
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133942471885525213",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Jack1114503: 发现简中区不少人玩x有个通病。\n\n刷到别人的帖子，惜赞如金。\n发完自己的帖子，在线等赞。😂\n\n点个赞跟扣话费似的，点个关注跟分家产似的。\n\n可转头看到别人破万粉了，又羡慕得不行。\n\n其实我在𝕏上认识的很多朋友，都是从一个赞、一句评论开始的。…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2037915149173182465",
+        "conversation_id": "2134289282944954500",
+        "created_at": "2026-12-19T14:06:32.000Z",
+        "display_text_range": [
+          0,
+          138
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-19T15:06:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2134289282944954500"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1836765350291222528",
+              "start": 3,
+              "username": "Jack1114503"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134289282944954500",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 8
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133942471885525213",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Jack1114503: 发现简中区不少人玩x有个通病。\n\n刷到别人的帖子，惜赞如金。\n发完自己的帖子，在线等赞。😂\n\n点个赞跟扣话费似的，点个关注跟分家产似的。\n\n可转头看到别人破万粉了，又羡慕得不行。\n\n其实我在𝕏上认识的很多朋友，都是从一个赞、一句评论开始的。…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1836765350291222528",
+        "conversation_id": "2133942471885525213",
+        "created_at": "2026-12-18T15:08:26.000Z",
+        "display_text_range": [
+          0,
+          141
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T16:08:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133942471885525213"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2133942471885525213",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "发现简中区不少人玩x有个通病。\n\n刷到别人的帖子，惜赞如金。\n发完自己的帖子，在线等赞。😂\n\n点个赞跟扣话费似的，点个关注跟分家产似的。\n\n可转头看到别人破万粉了，又羡慕得不行。\n\n其实我在𝕏上认识的很多朋友，都是从一个赞、一句评论开始的。\n\n觉得有意思就点个赞，聊得来就交个朋友。\n\n流量这东西，本来就可以互相成就。\n\n你连别人的场子都不愿意捧，凭什么指望自己开业的时候高朋满座？"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 14,
+          "impression_count": 26507,
+          "like_count": 959,
+          "quote_count": 1,
+          "reply_count": 181,
+          "retweet_count": 8
+        },
+        "reply_settings": "everyone",
+        "text": "发现简中区不少人玩x有个通病。\n\n刷到别人的帖子，惜赞如金。\n发完自己的帖子，在线等赞。😂\n\n点个赞跟扣话费似的，点个关注跟分家产似的。\n\n可转头看到别人破万粉了，又羡慕得不行。\n\n其实我在𝕏上认识的很多朋友，都是从一个赞、一句评论开始的。\n\n觉得有意思就点个赞，聊得来就交个朋友。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-28T15:31:11.000Z",
+        "description": "MtF | 07 | 无性恋 | 对所有人都很友好的🥺 | 社交焦虑障碍请见谅 | 不混圈 | 繁/简/ENG | 出生地:HK",
+        "id": "2037915149173182465",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2134289282944954500",
+        "name": "Luna (焦虑ing)",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2037915149173182465/1775201245",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2040980903027933184/zF_8vvq7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 811,
+          "following_count": 622,
+          "like_count": 14601,
+          "listed_count": 3,
+          "media_count": 125,
+          "tweet_count": 2452
+        },
+        "url": "",
+        "username": "luna_1111__",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-19T13:52:53.000Z",
+        "description": "Ai+自媒体是当下普通人最大的杠杆！\nFDE pro，已交付十个以上项目。\n定投纳指。（一次尝试）\n每天发帖反馈，\n抱着学徒的心理学习任何东西。",
+        "id": "1836765350291222528",
+        "is_identity_verified": false,
+        "location": "目前base 杭州",
+        "most_recent_tweet_id": "2133947784416072014",
+        "name": "浮白",
+        "pinned_tweet_id": "2127766927322107962",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046953322083655680/71CF2fFm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3703,
+          "following_count": 3373,
+          "like_count": 26804,
+          "listed_count": 1,
+          "media_count": 78,
+          "tweet_count": 5306
+        },
+        "url": "",
+        "username": "Jack1114503",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

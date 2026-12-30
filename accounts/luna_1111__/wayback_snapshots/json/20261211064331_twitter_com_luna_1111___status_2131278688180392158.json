@@ -1,0 +1,385 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2037915149173182465",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Linux",
+          "id": "848959431836487680",
+          "name": "Linux"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Linux",
+          "id": "848959431836487680",
+          "name": "Linux"
+        }
+      }
+    ],
+    "conversation_id": "2131038054001623409",
+    "created_at": "2026-12-11T06:43:31.000Z",
+    "display_text_range": [
+      15,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T07:43:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131278688180392158"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2024129874894745600",
+          "start": 0,
+          "username": "Estradiol_mtf"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131278688180392158",
+    "in_reply_to_user_id": "2024129874894745600",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131038054001623409",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Estradiol_mtf 我第一个安装的linux distro就是kali呢ww"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2037915149173182465",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Linux",
+              "id": "848959431836487680",
+              "name": "Linux"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Linux",
+              "id": "848959431836487680",
+              "name": "Linux"
+            }
+          }
+        ],
+        "conversation_id": "2131038054001623409",
+        "created_at": "2026-12-11T06:43:31.000Z",
+        "display_text_range": [
+          15,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T07:43:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131278688180392158"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2024129874894745600",
+              "start": 0,
+              "username": "Estradiol_mtf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131278688180392158",
+        "in_reply_to_user_id": "2024129874894745600",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131038054001623409",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Estradiol_mtf 我第一个安装的linux distro就是kali呢ww"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2024129874894745600",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Linux",
+              "id": "848959431836487680",
+              "name": "Linux"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Linux",
+              "id": "848959431836487680",
+              "name": "Linux"
+            }
+          }
+        ],
+        "conversation_id": "2131038054001623409",
+        "created_at": "2026-12-10T14:47:19.000Z",
+        "display_text_range": [
+          0,
+          170
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T15:47:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131038054001623409"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2131038054001623409",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "kali我认为就是个垃圾喵\n\nkali我认为是所有linux发行版最垃的操作系统新手用起来太折腾不如arch简单的又不如使用debian而且root权限和免费的一样大放送并且渗透测试又不如blackarch pentoo parrotOS backbox这些专攻或者更全面kali就像是一个花心的渗透操作系统而且又没有blackarch全面\n\n并且我还要说一个就是我认为分区+格式化+安装编译基础环境+编译内核+安装GURB是一个很简单过程啊而且后面只需要编译5w-10w个包左右Firefox niri等等就可以使用了而且emerge自己操作的就算是gentoo都那么简单了为啥还要使用kali这种垃圾"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 134,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "kali我认为就是个垃圾喵\n\nkali我认为是所有linux发行版最垃的操作系统新手用起来太折腾不如arch简单的又不如使用debian而且root权限和免费的一样大放送并且渗透测试又不如blackarch pentoo parrotOS backbox这些专攻或者更全面kali就像是一个花心的渗透操作系统而且又没有blackarch全面"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-28T15:31:11.000Z",
+        "description": "MtF | 07 | 无性恋 | 对所有人都很友好的🥺 | 社交焦虑障碍请见谅 | 不混圈 | 繁/简/ENG | 出生地:HK",
+        "id": "2037915149173182465",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131278688180392158",
+        "name": "Luna (焦虑ing)",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2037915149173182465/1775201245",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2040980903027933184/zF_8vvq7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 786,
+          "following_count": 621,
+          "like_count": 14173,
+          "listed_count": 2,
+          "media_count": 124,
+          "tweet_count": 2329
+        },
+        "url": "",
+        "username": "luna_1111__",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-18T14:32:34.000Z",
+        "description": "github: https://t.co/bNW7dMnpRv\n\nOyama-s-HRT-Tracker Developer\n\nMy blog:https://t.co/csCuxbX5Bh\n\nTrans Girl 🏳️‍⚧️",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "github.com/fantuanmtf",
+                "end": 31,
+                "expanded_url": "https://github.com/fantuanmtf",
+                "start": 8,
+                "url": "https://t.co/bNW7dMnpRv"
+              },
+              {
+                "display_url": "…7srrg4ud3b3fm6wtigono5ii3ldw3qd.onion",
+                "end": 95,
+                "expanded_url": "http://lgbtqiadfu5epuzzc52vsmw657srrg4ud3b3fm6wtigono5ii3ldw3qd.onion",
+                "start": 72,
+                "url": "https://t.co/csCuxbX5Bh"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "…7srrg4ud3b3fm6wtigono5ii3ldw3qd.onion",
+                "end": 23,
+                "expanded_url": "http://lgbtqiadfu5epuzzc52vsmw657srrg4ud3b3fm6wtigono5ii3ldw3qd.onion/",
+                "start": 0,
+                "url": "https://t.co/wjsG7APgzZ"
+              }
+            ]
+          }
+        },
+        "id": "2024129874894745600",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131240718333260271",
+        "name": "シュガーオレンジ",
+        "pinned_tweet_id": "2131046895984513468",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2024129874894745600/1789250214",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105176291893026816/4bl66eg6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 467,
+          "following_count": 63,
+          "like_count": 9,
+          "listed_count": 3,
+          "media_count": 311,
+          "tweet_count": 2109
+        },
+        "url": "https://t.co/wjsG7APgzZ",
+        "username": "Estradiol_mtf",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

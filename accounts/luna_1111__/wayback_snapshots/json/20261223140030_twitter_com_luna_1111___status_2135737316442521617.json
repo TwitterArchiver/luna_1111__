@@ -1,0 +1,246 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2037915149173182465",
+    "conversation_id": "2135737316442521617",
+    "created_at": "2026-12-23T14:00:30.000Z",
+    "display_text_range": [
+      0,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-23T15:00:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2135737316442521617"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/AmJellyCar/sta…",
+          "end": 43,
+          "expanded_url": "https://twitter.com/AmJellyCar/status/2135722725784146136",
+          "start": 20,
+          "url": "https://t.co/oHuKaF1IAY"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2135737316442521617",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2135722725784146136",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "国外的trans真的都好可爱 羡慕…🥺 https://t.co/oHuKaF1IAY"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1812,
+        "media_key": "3_2135722717701922816",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaOcfwda4AAbfXp.jpg",
+        "width": 2783
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2037915149173182465",
+        "conversation_id": "2135737316442521617",
+        "created_at": "2026-12-23T14:00:30.000Z",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-23T15:00:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2135737316442521617"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/AmJellyCar/sta…",
+              "end": 43,
+              "expanded_url": "https://twitter.com/AmJellyCar/status/2135722725784146136",
+              "start": 20,
+              "url": "https://t.co/oHuKaF1IAY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135737316442521617",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135722725784146136",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "国外的trans真的都好可爱 羡慕…🥺 https://t.co/oHuKaF1IAY"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2135722717701922816"
+          ]
+        },
+        "author_id": "2071693390895616000",
+        "conversation_id": "2135722725784146136",
+        "created_at": "2026-12-23T13:02:32.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-23T14:02:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2135722725784146136"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/R8UvkxQRYz",
+              "end": 41,
+              "expanded_url": "https://x.com/AmJellyCar/status/2135722725784146136/photo/1",
+              "media_key": "3_2135722717701922816",
+              "start": 18,
+              "url": "https://t.co/R8UvkxQRYz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135722725784146136",
+        "lang": "in",
+        "media_metadata": [
+          {
+            "media_key": "3_2135722717701922816"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 664,
+          "like_count": 126,
+          "quote_count": 1,
+          "reply_count": 5,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "nyaa... &lt;w&lt; https://t.co/R8UvkxQRYz"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-28T15:31:11.000Z",
+        "description": "07 | MtF | 无性恋 | ADHD 社交焦虑障碍请见谅🥺 | 不混圈 | 繁/简/ENG | 出生地:HK",
+        "id": "2037915149173182465",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2135737316442521617",
+        "name": "Luna (焦虑ing)",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2037915149173182465/1775201245",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2040980903027933184/zF_8vvq7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 822,
+          "following_count": 624,
+          "like_count": 14737,
+          "listed_count": 4,
+          "media_count": 119,
+          "tweet_count": 2434
+        },
+        "url": "",
+        "username": "luna_1111__",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-29T20:33:32.000Z",
+        "description": "girl EST. 2024 ♀️\nmassively skill issued 🎮\nDMs open, let's be friends? 💖\nneed.... more.... jirai.... outfits.... ✨️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "amjellycar.carrd.co",
+                "end": 23,
+                "expanded_url": "https://amjellycar.carrd.co/",
+                "start": 0,
+                "url": "https://t.co/svD0jrQ0aY"
+              }
+            ]
+          }
+        },
+        "id": "2071693390895616000",
+        "is_identity_verified": false,
+        "location": "shrimp town",
+        "most_recent_tweet_id": "2135722725784146136",
+        "name": "Angelica 🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071693390895616000/1783640016",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2071785286196133888/UaLXtgHt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8059,
+          "following_count": 139,
+          "like_count": 4945,
+          "listed_count": 11,
+          "media_count": 401,
+          "tweet_count": 2650
+        },
+        "url": "https://t.co/svD0jrQ0aY",
+        "username": "AmJellyCar",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
